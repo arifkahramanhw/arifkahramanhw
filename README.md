@@ -15,6 +15,7 @@ A Windows desktop program that turns a **manufacturer part number** into an Alti
 * **Data you can trust:** every pin, pad and model states its source (maker datasheet, distributor API, EasyEDA/LCSC, KiCad); a similar part number or package is never substituted.
 * **Standards-based geometry:** IPC-7351B land patterns and JEDEC package bodies when no source has a footprint; pad numbering always comes from the maker.
 * **Native Altium files:** its own writer and reader for Altium's binary library formats, with Altium Designer in the loop through DelphiScript jobs.
+* **Architecture:** [how it is built](https://github.com/arifkahramanhw/library-generator/blob/main/docs/ARCHITECTURE.md): layers, design decisions, 3D checks and testing.
 * **Engineered for reliability:** about 1,300 automated tests, a golden part set replayed before each release, and batch runs of 200+ real parts.
 
 ## 🧰 Tools and technologies
